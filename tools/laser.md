@@ -1,11 +1,11 @@
 ---
 title: 80W Laser Cutter
-description: 
+description: ''
 published: true
-date: 2026-10-31T00:53:22.174Z
-tags: tool
+date: '2026-12-07T04:47:13.565Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-14T02:00:26.559Z
+dateCreated: '2025-12-14T02:00:26.559Z'
 ---
 
 # 80W CO₂ Blue Laser Cutter
