@@ -2,10 +2,10 @@
 title: Miscellaneous Tools
 description: Smaller tools or tools that still need dedicated pages.
 published: true
-date: 2026-06-30T01:17:22.476Z
-tags: 
+date: '2026-12-07T04:49:11.647Z'
+tags: []
 editor: markdown
-dateCreated: 2026-04-28T05:42:27.067Z
+dateCreated: '2026-04-28T05:42:27.067Z'
 ---
 
 # Miscellaneous Tools
@@ -65,4 +65,3 @@ dateCreated: 2026-04-28T05:42:27.067Z
 - **Injection molding thing.** It's on the top of the big red shelves. As it turns out, injection molding is hard.
 - **Small pneumatic nailgun.** Lives in the black bin things on the big red shelves.
 - **Lab-Heat Muffle Furnace.** Gets very hot. 1000C? Probably works? Lives on the wire cart for some reason. The bricks above it are not fire-bricks. They're just normal-bricks. I don't know why they're there either.
-
