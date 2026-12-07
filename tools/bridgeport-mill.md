@@ -2,10 +2,10 @@
 title: Bridgeport Mill
 description: Brrrrrrrrr
 published: true
-date: 2026-07-15T07:20:59.037Z
-tags: 
+date: '2026-12-07T04:47:37.651Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-15T01:50:17.201Z
+dateCreated: '2025-12-15T01:50:17.201Z'
 ---
 
 # Bridgeport Mill
