@@ -2,8 +2,11 @@
 title: Hakko FR-300 Desoldering Tool
 description: Handheld Desoldering Tool
 published: true
-date: '2026-12-07T05:09:08.210Z'
-tags: []
+date: '2026-12-07T05:10:09.909Z'
+tags:
+  - tool
+  - electronics
+  - soldering
 editor: markdown
 dateCreated: '2026-12-07T05:00:10.446Z'
 ---
