@@ -2,10 +2,10 @@
 title: Comfee DCDC22P Dishwasher
 description: Dishwasher
 published: true
-date: 2026-07-28T22:56:51.293Z
-tags: kitchen
+date: '2026-12-07T04:50:01.683Z'
+tags: []
 editor: markdown
-dateCreated: 2026-07-28T22:56:51.293Z
+dateCreated: '2026-07-28T22:56:51.293Z'
 ---
 
 # Dishwasher
