@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-07T04:41:28.583Z'
+date: '2026-12-07T05:14:18.330Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -33,12 +33,15 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Thermal Laminator](/tools/laminator.md)
 
 # Electronics workbench
-* [Workbench page](/electronics/index)
 * Programmable power supplies
 * DC electronic load
 * 4ch 100MHz Digital Oscilloscope
 * Soldering station, hot air
-* Hakko desoldering gun
+* [Metcal RFG-30 Soldering Iron](/tools/metcal-rfg-30)
+* [Hakko FR-300 Desoldering Tool](/tools/hakko-fr-300-desoldering-tool)
+
+*[Electronics Workbench Page](/electronics/index)*
+
 
 # 3D printers
 * 3x Prusa i3
