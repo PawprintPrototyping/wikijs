@@ -2,8 +2,11 @@
 title: Metcal RFG-30
 description: High Performance Pencil Soldering Station
 published: false
-date: '2026-12-07T04:46:40.329Z'
-tags: []
+date: '2026-12-07T05:10:36.562Z'
+tags:
+  - tool
+  - soldering
+  - electronics
 editor: markdown
 dateCreated: '2026-12-07T04:46:40.329Z'
 ---
