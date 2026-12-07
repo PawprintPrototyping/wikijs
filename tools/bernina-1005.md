@@ -2,10 +2,10 @@
 title: Bernina 1005 Sewing Machine
 description: Beginner-friendly sewing machine
 published: true
-date: 2026-06-29T04:29:45.369Z
-tags: tool
+date: '2026-12-07T04:49:34.989Z'
+tags: []
 editor: markdown
-dateCreated: 2026-06-28T04:51:58.503Z
+dateCreated: '2026-06-28T04:51:58.503Z'
 ---
 
 # Bernina 1005 Sewing Machine
