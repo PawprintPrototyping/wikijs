@@ -1,16 +1,16 @@
 ---
 title: Tools
-description: 
+description: ''
 published: true
-date: 2026-06-28T04:54:45.547Z
-tags: 
+date: '2026-12-07T04:41:28.583Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-15T21:19:22.073Z
+dateCreated: '2025-12-15T21:19:22.073Z'
 ---
 
 # Index
 
-A non-exhaustive index of our tools.
+A non-exhaustive index of our tools. Some tools require certification before use, see the page for the tool for more information
 
 # Large tools
 * [80W Laser cutter](/tools/laser)
