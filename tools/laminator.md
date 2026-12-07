@@ -2,7 +2,7 @@
 title: Laminator
 description: ''
 published: true
-date: '2026-11-25T04:10:08.066Z'
+date: '2026-12-07T04:48:05.621Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:21:16.049Z'
