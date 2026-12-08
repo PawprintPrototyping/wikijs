@@ -2,7 +2,7 @@
 title: Forklift
 description: ''
 published: true
-date: '2026-12-07T04:58:55.798Z'
+date: '2026-12-08T16:54:11.368Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-01T21:40:37.493Z'
@@ -23,6 +23,8 @@ dateCreated: '2026-11-01T21:40:37.493Z'
 - Maximum reach height: 14'
 - Drive tread width: 39.3"
 - Battery: 24v lead acid (1367 to 1764 lbs)
+
+![forklift-back.jpg](/img/forklift-back.jpg)
 
 # Safety and Certification
 
