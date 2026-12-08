@@ -2,7 +2,7 @@
 title: Comfee DCDC22P Dishwasher
 description: Dishwasher
 published: true
-date: '2026-12-07T04:50:01.683Z'
+date: '2026-12-08T16:55:45.355Z'
 tags: []
 editor: markdown
 dateCreated: '2026-07-28T22:56:51.293Z'
@@ -11,6 +11,8 @@ dateCreated: '2026-07-28T22:56:51.293Z'
 # Dishwasher
 
 We have a small countertop dishwasher for cleaning reusable kitchenware.  Having a dishwasher means we can reduce our reliance on disposable solo cups. 
+
+![comfee-dishwasher.jpg](/img/comfee-dishwasher.jpg)
 
 It is a Comfee model CDC22P1ABB.
 
