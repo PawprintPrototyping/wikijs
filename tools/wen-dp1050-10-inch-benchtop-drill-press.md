@@ -2,9 +2,10 @@
 title: WEN DP1050 10-Inch Benchtop Drill Press
 description: ''
 published: true
-date: '2026-12-09T06:45:57.333Z'
+date: '2026-12-09T06:46:31.079Z'
 tags:
   - tool
+  - woodworking
 editor: markdown
 dateCreated: '2026-12-09T06:45:57.333Z'
 ---
