@@ -2,8 +2,9 @@
 title: Template
 description: ''
 published: true
-date: '2026-12-07T04:57:51.507Z'
-tags: []
+date: '2026-12-09T01:41:29.848Z'
+tags:
+  - tool
 editor: markdown
 dateCreated: '2025-12-15T21:33:29.548Z'
 ---
