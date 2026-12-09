@@ -2,7 +2,7 @@
 title: Excellence
 description: Be excellent to each other.
 published: true
-date: '2026-12-09T08:46:40.484Z'
+date: '2026-12-09T08:47:50.173Z'
 tags: []
 editor: markdown
 dateCreated: '2026-05-21T19:03:41.018Z'
@@ -35,7 +35,7 @@ If someone's behavior is making the space unwelcoming or unsafe:
 1. **Talk to them directly** if you feel comfortable doing so. Most issues are misunderstandings.
 2. **Ask another member for support** if you'd rather not handle it alone.
 3. **Ask them to leave** if attempts to diffuse an argument fail.  This is a soft reset to enable better resolution after everyone has cooled down later.
-4. **Contact [the board](/the-board)** via Telegram or [email](mailto:board@pawprintprototyping.org) if the behavior is ongoing or poses a serious safety concern.
+4. **Contact [the board](/the-board)** via Telegram or email if the behavior is ongoing or poses a serious safety concern.
 
 As a last resort, and to protect the community, the board has the authority to revoke access to the space for people who consistently fail to be excellent.  Details of this process are outlined in our [bylaws](https://pawprintprototyping.org/pages/bylaws/).
 
