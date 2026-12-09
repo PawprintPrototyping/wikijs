@@ -1,8 +1,8 @@
 ---
-title: 36" Sheet Metal Brake
+title: Central Machinery 36" Sheet Metal Brake With Stand
 description: ''
 published: true
-date: '2026-12-09T01:40:26.919Z'
+date: '2026-12-09T01:42:10.495Z'
 tags:
   - tool
   - metalworking
@@ -10,7 +10,7 @@ editor: markdown
 dateCreated: '2026-12-09T01:40:26.919Z'
 ---
 
-# 36" Sheet Metal Brake
+# Central Machinery 36" Sheet Metal Brake With Stand
 
 >🤚 Tool Info
 >
