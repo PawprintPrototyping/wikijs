@@ -2,9 +2,10 @@
 title: Ellageo Plus Embroidery Machine BLL2
 description: ''
 published: true
-date: '2026-12-09T07:27:07.401Z'
+date: '2026-12-09T07:35:48.981Z'
 tags:
   - tool
+  - textiles
 editor: markdown
 dateCreated: '2026-12-09T07:27:07.401Z'
 ---
