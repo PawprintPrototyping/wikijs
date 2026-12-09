@@ -2,9 +2,11 @@
 title: Central Pneumatic 40 lb. Capacity Floor Blast Cabinet (Sandblasting Cabinet)
 description: ''
 published: true
-date: '2026-12-09T07:08:23.572Z'
+date: '2026-12-09T07:11:44.747Z'
 tags:
   - tool
+  - metalworking
+  - sanding
 editor: markdown
 dateCreated: '2026-12-09T07:08:23.572Z'
 ---
