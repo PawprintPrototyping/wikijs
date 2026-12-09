@@ -2,7 +2,7 @@
 title: VEVOR 15" Fabric Heat Press
 description: ''
 published: true
-date: '2026-12-09T07:35:14.018Z'
+date: '2026-12-09T08:39:02.624Z'
 tags:
   - tool
   - textiles
@@ -34,8 +34,6 @@ dateCreated: '2026-12-09T07:35:14.018Z'
 
 >This tool gets hot and applies lots of pressure! It can both burn you and crush you or do both at the same time.
 {.is-danger}
-
-## Prohibited Operations
 
 # Certified Members
 
