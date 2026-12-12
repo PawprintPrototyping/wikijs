@@ -1,11 +1,11 @@
 ---
 title: 3D Printers
-description: 
+description: ''
 published: true
-date: 2026-01-21T02:52:12.961Z
-tags: 
+date: '2026-12-12T01:21:48.478Z'
+tags: []
 editor: markdown
-dateCreated: 2026-01-21T02:51:16.215Z
+dateCreated: '2026-01-21T02:51:16.215Z'
 ---
 
 # 3D Printers
@@ -72,8 +72,20 @@ Please consult the full [filament material guide](https://help.prusa3d.com/filam
 |Ideal            |PLA, PETG, TPU, PVA |
 |Not Recommended  |ABS, ASA, PC, PA, PET, Carbon/Glass Fiber Reinforced Polymer |
 
-
 >⚠️ TPU does not work with the AMS, and must be loaded into the extruder directly.
+{.is-warning}
+
+### Snapmaker U1 compatible materials
+
+| Notes           | Materials          |
+|-----------------|--------------------|
+|Ideal            |PLA, PETG, PVA, ABS, ASA, PC, PA, PET|
+|Not Recommended  |TPU, Flex, Glow, Carbon/Glass Fiber Reinforced Polymer |
+
+>⚠️ TPU is not compatible with the bowden feed system and requires a special feeder.
+{.is-warning}
+
+>⚠️ The Snapmaker does not have hardened nozzles, and should not be used with abrasive composites.
 {.is-warning}
 
 ### Ender 3v3 compatible materials
