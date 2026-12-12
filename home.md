@@ -1,11 +1,11 @@
 ---
 title: Home
-description: 
+description: ''
 published: true
-date: 2026-08-26T05:40:48.463Z
-tags: 
+date: '2026-12-12T04:45:36.119Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-13T23:10:08.382Z
+dateCreated: '2025-12-13T23:10:08.382Z'
 ---
 
 # Pawprint Prototyping Wiki
@@ -45,6 +45,10 @@ Welcome to the Pawprint Wiki. Here you'll find documentation about our tools, ho
 
 - [Infra Interest](/Interest-Groups/infra-interest) — Bi-monthly meetup covering Linux, self-hosting, networking, and home-lab topics.
 - Ham Club (our club call is KM4WS)
+
+## Tutorials
+
+- [YouTube: Bernina 1008 Threading the Machine Tutorial](https://youtu.be/fEzl-pVbFA4)
 
 ## Contributing to This Wiki
 
