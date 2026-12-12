@@ -2,7 +2,7 @@
 title: Bernina 1005 Sewing Machine
 description: Beginner-friendly sewing machine
 published: true
-date: '2026-12-07T04:49:34.989Z'
+date: '2026-12-12T05:43:36.621Z'
 tags: []
 editor: markdown
 dateCreated: '2026-06-28T04:51:58.503Z'
@@ -110,3 +110,8 @@ Threading the needle is not much different than any other sewing machine. Here's
 1. Slide the bobbin shaft to the right.
 1. Power on the machine.
 1. Press on the sewing pedal, and watch it wind!
+
+## Tutorials
+
+- [YouTube: Bernina 1008 Threading the Machine Tutorial](https://youtu.be/fEzl-pVbFA4)
+- [Bernina 1008 Bobbin Case Mastery: Installation, Troubleshooting & Maintenance Guide](https://maggieframestore.com/blogs/maggieframe-news/bernina-1008-bobbin-case-mastery-installation-troubleshooting-maintenance-guide)
