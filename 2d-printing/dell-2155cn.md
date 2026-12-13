@@ -1,11 +1,13 @@
 ---
 title: Dell 2155cn Color MFP
-description: 
+description: ''
 published: true
-date: 2026-06-30T02:14:57.931Z
-tags: 
+date: '2026-12-13T04:13:30.517Z'
+tags:
+  - 2d-printing
+  - tool
 editor: markdown
-dateCreated: 2026-06-30T01:16:42.627Z
+dateCreated: '2026-06-30T01:16:42.627Z'
 ---
 
 # Dell 2155cn Color MFP
@@ -54,6 +56,9 @@ No certifications are required to scan or print.
 ## Hazards
 
 >Printers may cause a loss of sanity.
+{.is-danger}
+
+>Printers can smell your fear, this will cause them to stop working.
 {.is-danger}
 
 >**Linux**, If you print an image to it from linux it will print your image 3 times side-by-side in decreasing widths and quality. When this happens, you may wobble the laminated paper creature on the side of the PPE cabinet.
