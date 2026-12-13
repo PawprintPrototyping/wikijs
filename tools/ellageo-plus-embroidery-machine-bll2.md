@@ -2,7 +2,7 @@
 title: Ellageo Plus Embroidery Machine BLL2
 description: ''
 published: true
-date: '2026-12-09T07:35:48.981Z'
+date: '2026-12-13T23:02:05.883Z'
 tags:
   - tool
   - textiles
@@ -27,6 +27,12 @@ dateCreated: '2026-12-09T07:27:07.401Z'
 # Description
 
 Computerized embroidery machine used to embroider fabric. Make patches, custom hats, shirts, pants, lab coats, etc.
+
+It can embroidery PES files (same format as the Brother embroidery machine stored upstairs).
+
+## Quirks
+
+This embroidery machine is picky about USB drive filesystem formats.  I recommend using the paw flash drive with the embroidery keychain attached, otherwise be sure to format your drive as FAT32 (exfat will appear to work, but will be *extremely* slow to access).
 
 ## Hazards
 
