@@ -2,7 +2,7 @@
 title: Ellageo Plus Embroidery Machine BLL2
 description: ''
 published: true
-date: '2026-12-13T23:02:05.883Z'
+date: '2026-12-13T23:02:23.957Z'
 tags:
   - tool
   - textiles
@@ -28,7 +28,7 @@ dateCreated: '2026-12-09T07:27:07.401Z'
 
 Computerized embroidery machine used to embroider fabric. Make patches, custom hats, shirts, pants, lab coats, etc.
 
-It can embroidery PES files (same format as the Brother embroidery machine stored upstairs).
+It works with PES files (same format as the Brother embroidery machine stored upstairs).
 
 ## Quirks
 
