@@ -1,11 +1,13 @@
 ---
 title: Canon PIXMA PRO-100
-description: 
+description: ''
 published: true
-date: 2026-06-30T01:54:34.879Z
-tags: 
+date: '2026-12-13T04:15:30.429Z'
+tags:
+  - 2d-printing
+  - tool
 editor: markdown
-dateCreated: 2026-06-30T01:54:34.879Z
+dateCreated: '2026-06-30T01:54:34.879Z'
 ---
 
 # Canon PIXMA PRO-100
@@ -19,7 +21,7 @@ dateCreated: 2026-06-30T01:54:34.879Z
 >
 >{.is-info}
 
-![Canon PIXMA PRO-100](/img/6228b002_pixma-pro-100_primary.jpg){ align=right style="width: 50%" }
+![canon-pro100.jpg](/img/canon-pro100.jpg)
 # Description
 
 A wireless colo(u)r large format printer
