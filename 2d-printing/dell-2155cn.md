@@ -2,7 +2,7 @@
 title: Dell 2155cn Color MFP
 description: ''
 published: true
-date: '2026-12-13T04:13:30.517Z'
+date: '2026-12-13T04:14:35.034Z'
 tags:
   - 2d-printing
   - tool
