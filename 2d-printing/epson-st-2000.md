@@ -1,11 +1,13 @@
 ---
 title: Epson ST 2000
-description: 
+description: ''
 published: true
-date: 2026-07-09T08:07:46.413Z
-tags: 
+date: '2026-12-13T04:12:21.504Z'
+tags:
+  - 2d-printing
+  - tool
 editor: markdown
-dateCreated: 2026-06-29T20:47:35.848Z
+dateCreated: '2026-06-29T20:47:35.848Z'
 ---
 
 # Subby (EPSON WorkForce ST-2000 Color Printer and Scanner)
@@ -19,7 +21,8 @@ dateCreated: 2026-06-29T20:47:35.848Z
 >
 >{.is-info}
 
-![EPSON ST-2000](/img/epson_st2000.jpg){ align=right style="width: 50%" }
+![st2000.jpg](/img/st2000.jpg)
+
 >Don't use this for normal printing. Do use it for fancy dyesub printing.
 {.is-info}
 # Description
