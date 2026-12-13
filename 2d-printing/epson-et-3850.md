@@ -2,10 +2,12 @@
 title: Epson ET 3850
 description: You like making labels, don't you
 published: true
-date: 2026-06-29T20:49:36.327Z
-tags: 
+date: '2026-12-13T04:10:58.269Z'
+tags:
+  - 2d-printing
+  - tool
 editor: markdown
-dateCreated: 2025-12-15T21:18:01.096Z
+dateCreated: '2025-12-15T21:18:01.096Z'
 ---
 
 # Squidward (EPSON EcoTank ET-3850 Color Printer and Scanner)
@@ -19,7 +21,7 @@ dateCreated: 2025-12-15T21:18:01.096Z
 >
 >{.is-info}
 
-![EPSON ET-3850](/epson_et-3850.jpg){ align=right style="width: 50%" }
+![et3850.jpg](/img/et3850.jpg)
 
 # Description
 
