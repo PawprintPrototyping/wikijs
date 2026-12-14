@@ -2,7 +2,7 @@
 title: Agendas & Minutes
 description: Infra-interest meeting agendas and minutes template
 published: true
-date: '2026-12-14T00:10:25.139Z'
+date: '2026-12-14T00:14:30.314Z'
 tags: []
 editor: markdown
 dateCreated: '2026-02-13T02:12:07.250Z'
@@ -20,7 +20,7 @@ Please help us take notes by joining this document from your laptop.
 # Attendance
 
 * Host: Rechner
-* In-person
+* In-person: 
 * Online:
 
 # Introductions. Name, background, goals or interests for the meeting.
