@@ -2,9 +2,10 @@
 title: RYOBI 7-1/4 in. Circular Saw P508
 description: ''
 published: true
-date: '2026-12-14T07:27:33.704Z'
+date: '2026-12-14T07:27:48.243Z'
 tags:
   - tool
+  - woodworking
 editor: markdown
 dateCreated: '2026-12-14T07:27:33.704Z'
 ---
