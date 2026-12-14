@@ -2,9 +2,10 @@
 title: RYOBI Angle Grinder PCL445
 description: ''
 published: true
-date: '2026-12-14T06:34:26.591Z'
+date: '2026-12-14T06:35:55.075Z'
 tags:
   - tool
+  - metalworking
 editor: markdown
 dateCreated: '2026-12-14T06:34:26.591Z'
 ---
