@@ -2,9 +2,11 @@
 title: RYOBI Cordless 3-Speed 1/2 in. Impact Wrench P261
 description: ''
 published: true
-date: '2026-12-14T06:53:26.209Z'
+date: '2026-12-14T06:53:58.200Z'
 tags:
   - tool
+  - metalworking
+  - woodworking
 editor: markdown
 dateCreated: '2026-12-14T06:53:26.209Z'
 ---
