@@ -2,7 +2,7 @@
 title: ADS-B Flight Feeder
 description: ''
 published: true
-date: '2026-12-16T18:53:41.370Z'
+date: '2026-12-16T19:23:07.055Z'
 tags: []
 editor: markdown
 dateCreated: '2026-02-11T03:43:49.183Z'
@@ -52,3 +52,4 @@ https://flightfeeder.pawprint.space/
 |1090MHz UK|https://map.1090mhz.uk/tar1090/|
 |ADSBItalia|https://map.adsbitalia.it/|
 |PlaneTrack|https://planetrack.ai/|
+|Skydex|https://skydex.online/map|
