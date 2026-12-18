@@ -2,7 +2,7 @@
 title: Laguna Tools 13" Band Saw
 description: ''
 published: true
-date: '2026-12-09T06:12:33.471Z'
+date: '2026-12-18T03:52:57.891Z'
 tags:
   - tool
   - woodworking
@@ -70,3 +70,7 @@ Unfortunately, the manual is no longer attached to the machine (see rule 2)
 |Date | Event |
 |-----|-------|
 |||
+
+# Funny
+Actual ad for this bandsaw in the August 1996 issue of WOOD Magazine
+![six-inches-cool-joke-bro-i-totally-lauged.jpg](/img/six-inches-cool-joke-bro-i-totally-lauged.jpg)
