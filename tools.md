@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-07T05:14:18.330Z'
+date: '2026-12-18T03:37:19.777Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -14,35 +14,82 @@ A non-exhaustive index of our tools. Some tools require certification before use
 
 # Large tools
 * [80W Laser cutter](/tools/laser)
-* [Bridgeport Mill](/tools/bridgeport-mill)
-* [Mini-lathe](/tools/lathe)
 * [Compressor](/tools/compressor)
-# Woodworking
-* Various battery power tools
-* Table saw and router (Woodworking bench colocated by [Incognito Wang](https://t.me/incognito_wang))
-* Vertical bandsaw
+* [Forklift](/tools/forklift)
 
-# Graphic arts and textiles
-* [EPSON Color Printer and Scanner](/tools/epson-et-3850.md)
+# Battery Powered Hand Tools
+* [RYOBI 3/8" Crown Stapler P317](/tools/ryobi-3-8-crown-stapler-p317)
+* [RYOBI 7-1/4 in. Circular Saw P508](/tools/ryobi-7-1-4-in-circular-saw-p508)
+* [RYOBI Angle Grinder PCL445](/tools/ryobi-angle-grinder-pcl445)
+* [RYOBI Brushless 1/2" Drill/Driver P252](/tools/ryobi-brushless-1-2-drill-driver-kit-p252)
+* [RYOBI Cordless 3-Speed 1/2 in. Impact Wrench P261](/tools/ryobi-cordless-3-speed-1-2-in-impact-wrench-p261)
+* [RYOBI Cordless Rotary Tool Station PCL480](/tools/ryobi-cordless-rotary-tool-station-pcl480)
+* [RYOBI Hot Glue Gun PCL921](/tools/ryobi-hot-glue-gun-pcl921)
+* [RYOBI Impact Driver P239](/tools/ryobi-impact-driver-p239)
+* [RYOBI Portable Band Saw P590](/tools/ryobi-portable-band-saw-p590)
+
+# Woodworking
+* Table saw and router (Woodworking bench colocated by [Incognito Wang](https://t.me/incognito_wang))
+* [Laguna Tools 13" Band Saw](/tools/laguna-tools-13-band-saw)
+* [WEN DP1050 10-Inch Benchtop Drill Press](/tools/wen-dp1050-10-inch-benchtop-drill-press)
+
+# Metalworking
+
+* [Bauer 6" Bench Grinder with LED Light](/tools/bauer-6-bench-grinder-with-led-light)
+* [Central Machinery 36" Sheet Metal Brake With Stand](/tools/36-sheet-metal-brake)
+* [Central Pneumatic 40 lb. Capacity Floor Blast Cabinet (Sandblasting Cabinet)](/tools/central-pneumatic-40-lb-capacity-floor-blast-cabinet-sandblasting-cabinet)
+* [Chicago Electric 120V Spot Welder 61205](/tools/chicago-electric-120v-spot-welder-61205)
+* [Grizzly Arbor Press T26414](/tools/grizzly-arbor-press)
+* [Mini-Lathe](/tools/lathe)
+* [Bridgeport Mill](/tools/bridgeport-mill)
+
+# Graphic Arts
+* [Canon PIXMA PRO-100](/2d-printing/canon-pixma-pro-100)
+* [Dell 2155cn Color MFP](/2d-printing/dell-2155cn)
+* [Epson ET 3850](/2d-printing/epson-et-3850)
+* [Epson ST 2000](/2d-printing/epson-st-2000)
 * 28" wide vinyl cutter
-  * Works with Inkcut, or Signmaster Pro licensed on office PC 
+  * Works with Inkcut, or Signmaster Pro licensed on office PC
+* [Thermal Laminator](/tools/laminator.md)
+* [VEVOR Button Maker](/tools/vevor-button-maker)
+* [Silhouette Cameo 4 Pro](/tools/silhouette-cameo-4-pro)
+
+# Textiles 
 * [Bernina 1005 Sewing Machine](/tools/bernina-1005)
 * Brother desktop embroidery machine/sewing machine
   * License for Hatch digitizer on office PC
-* Tee-shirt heat press
-* [Thermal Laminator](/tools/laminator.md)
+* [VEVOR 15" Fabric Heat Press](/tools/vevor-15-fabric-heat-press)
+* [Ellageo Plus Embroidery Machine BLL2](/tools/ellageo-plus-embroidery-machine-bll2)
 
-# Electronics workbench
-* Programmable power supplies
+# Electronics Workbench
+* [Anritsu MS2802A Spectrum Analyzer](/tools/anritsu-ms2802a-spectrum-analyzer)
+* [Rigol DP832A Linear Power Supply](/tools/rigol-dp832a-linear-power-supply)
 * DC electronic load
-* 4ch 100MHz Digital Oscilloscope
-* Soldering station, hot air
+* [Saleae Logic 8](/tools/saleae-logic-8)
+* [Siglent SDS1104X-E (100 MHz, 1 GSa/s Dual, 500 MSa/s Quad) Oscilloscope](/tools/siglent-sds1104x-e-100-mhz-1-gsa-s-dual-500-msa-s-quad-oscilloscope)
+* [Soldering station, hot air](/tools/x-tronic-hot-air-rework-station-6040-xts)
 * [Metcal RFG-30 Soldering Iron](/tools/metcal-rfg-30)
 * [Hakko FR-300 Desoldering Tool](/tools/hakko-fr-300-desoldering-tool)
-
-*[Electronics Workbench Page](/electronics/index)*
-
+* [Datavac Electric Duster](/tools/datavac-electric-duster)
+* [HP 3325A Synthesizer Function Generator](/tools/hp-3325a-synthesizer)
+* [HP 8082A Pulse Generator](/tools/hp-8082a-pulse-generator)
+* [HP 8350B Sweep Oscillator](/tools/hp-8350b-sweep-oscillator)
+* [Mantis Elite Stereo Microscope](/tools/mantis-elite-stereo-microscope)
+* [UV EPROM Eraser](/tools/uv-eprom-eraser)
 
 # 3D printers
-* 3x Prusa i3
-* 2x Bambu AMS
+* [Bo Sheep (Prusa Mk4s)](/3d-printing/bomk4s)
+* [2x Bambu AMS](/3d-printing/bookera1ams)
+* [Eclipse (Bambu X-1 Carbon)](/3d-printing/eclipsex1c)
+* [Elegoo Saturn 4](/3d-printing/goodog)
+* [Lanolin Sheep (Prusa Mk4)](/3d-printing/lanolinmk4)
+* [Loona (Prusa Mk4s)](/3d-printing/lunamk4s)
+* [Orson Pig (Prusa Mini)](/3d-printing/orsonprusamini)
+* [Roy rooster (Ender 3V3)](/3d-printing/roye3v3)
+* [Sheldon chick (Bambu A1 + AMS)](/3d-printing/sheldona1ams)
+* [Snapmaker U1](/3d-printing/snapmaker-u1)
+
+# Cleaning
+* [Rigid 12 Gallon 5 HP Shop Vac](/tools/rigid-12-gallon-5-hp-shop-vac)
+* [Comfee DCDC22P Dishwasher](/tools/dish-washer)
+
