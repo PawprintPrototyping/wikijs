@@ -1,8 +1,8 @@
 ---
-title: Luna (Prusa Mk4s)
+title: Loona (Prusa Mk4s)
 description: ''
 published: true
-date: '2026-12-08T16:59:59.011Z'
+date: '2026-12-18T03:31:13.457Z'
 tags: []
 editor: markdown
 dateCreated: '2026-07-18T07:15:21.500Z'
