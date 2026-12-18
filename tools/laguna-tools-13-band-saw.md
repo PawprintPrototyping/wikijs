@@ -1,8 +1,8 @@
 ---
-title: Laguna Tools 13" Band Saw
+title: Laguna Tools 13" Band Saw (Rebadged Meber P320)
 description: ''
 published: true
-date: '2026-12-18T03:52:57.891Z'
+date: '2026-12-18T03:57:31.642Z'
 tags:
   - tool
   - woodworking
@@ -10,7 +10,7 @@ editor: markdown
 dateCreated: '2026-12-09T06:12:33.471Z'
 ---
 
-# Laguna Tools 13" Band Saw
+# Laguna Tools 13" Band Saw (Rebadged Meber P320)
 
 >🤚 Tool Info
 >>![certification](/certification.svg =20x) Certification Required
@@ -28,7 +28,7 @@ dateCreated: '2026-12-09T06:12:33.471Z'
 
 # Description
 
-Basic 13" band saw. Looks like it was made in italy in 1985 (unc bandsaw). Most information on it has been lost to time. Feel free to speak to certified members about it instead.
+Basic 13" band saw. Looks like it was made in italy in 1985 (unc bandsaw). Most information on it has been lost to time. We think it's a rebadged Meber P320 (Professional 320). Feel free to speak to certified members about it instead.
 
 # Safety and Certification
 
@@ -61,9 +61,10 @@ Unfortunately, the manual is no longer attached to the machine (see rule 2)
 # Manual
 
 **The original manual for this tool has been lost to time.** This manual is a close approximation, but remember that this is a 13 inch bandsaw. This manual is for a newer model, 14 inch bandsaw. The operation is very similar.
+* [1412-bandsaw-manual-052024.pdf](/pdf/1412-bandsaw-manual-052024.pdf)
 
-[1412-bandsaw-manual-052024.pdf](/pdf/1412-bandsaw-manual-052024.pdf)
-
+This is the original parts diagram, acquired from Meber in Italy 🍝
+* [p320-exploded-parts-diagram.pdf](/pdf/p320-exploded-parts-diagram.pdf)
 
 # Tool History
 
