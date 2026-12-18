@@ -2,13 +2,13 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-18T03:40:28.292Z'
+date: '2026-12-18T03:42:03.631Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
 ---
 
-# Index
+# Pawprint Prototyping Tool Index
 
 A non-exhaustive index of our tools. Some tools require certification before use, see the page for the tool for more information
 
@@ -28,12 +28,12 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [RYOBI Impact Driver P239](/tools/ryobi-impact-driver-p239)
 * [RYOBI Portable Band Saw P590](/tools/ryobi-portable-band-saw-p590)
 
-# Woodworking
+## Woodworking
 * Table saw and router (Woodworking bench colocated by [Incognito Wang](https://t.me/incognito_wang))
 * [Laguna Tools 13" Band Saw](/tools/laguna-tools-13-band-saw)
 * [WEN DP1050 10-Inch Benchtop Drill Press](/tools/wen-dp1050-10-inch-benchtop-drill-press)
 
-# Metalworking
+## Metalworking
 
 * [Bauer 6" Bench Grinder with LED Light](/tools/bauer-6-bench-grinder-with-led-light)
 * [Central Machinery 36" Sheet Metal Brake With Stand](/tools/36-sheet-metal-brake)
@@ -43,7 +43,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Mini-Lathe](/tools/lathe)
 * [Bridgeport Mill](/tools/bridgeport-mill)
 
-# Graphic Arts
+## Graphic Arts
 * [Canon PIXMA PRO-100](/2d-printing/canon-pixma-pro-100)
 * [Dell 2155cn Color MFP](/2d-printing/dell-2155cn)
 * [Epson ET 3850](/2d-printing/epson-et-3850)
@@ -54,14 +54,14 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [VEVOR Button Maker](/tools/vevor-button-maker)
 * [Silhouette Cameo 4 Pro](/tools/silhouette-cameo-4-pro)
 
-# Textiles 
+## Textiles 
 * [Bernina 1005 Sewing Machine](/tools/bernina-1005)
 * Brother desktop embroidery machine/sewing machine
   * License for Hatch digitizer on office PC
 * [VEVOR 15" Fabric Heat Press](/tools/vevor-15-fabric-heat-press)
 * [Ellageo Plus Embroidery Machine BLL2](/tools/ellageo-plus-embroidery-machine-bll2)
 
-# Electronics Workbench
+## Electronics Workbench
 * Opulo V4 Desktop Pick - N - Place
   * Opulo 8mm Feeders
   * Opulo 12mm Feeders
@@ -80,7 +80,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Mantis Elite Stereo Microscope](/tools/mantis-elite-stereo-microscope)
 * [UV EPROM Eraser](/tools/uv-eprom-eraser)
 
-# 3D printers
+## 3D printers
 * [Bo Sheep (Prusa Mk4s)](/3d-printing/bomk4s)
 * [2x Bambu AMS](/3d-printing/bookera1ams)
 * [Eclipse (Bambu X-1 Carbon)](/3d-printing/eclipsex1c)
@@ -92,7 +92,11 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Sheldon chick (Bambu A1 + AMS)](/3d-printing/sheldona1ams)
 * [Snapmaker U1](/3d-printing/snapmaker-u1)
 
-# Cleaning
+## Cleaning
 * [Rigid 12 Gallon 5 HP Shop Vac](/tools/rigid-12-gallon-5-hp-shop-vac)
 * [Comfee DCDC22P Dishwasher](/tools/dish-washer)
 
+# Making a New Tool Entry
+1) Clone the [Template](/tools/template)
+2) Fill out all the info for your tool. Don't forget the tags, a nice photo, and a manual!
+3) Link it here in the tool index
