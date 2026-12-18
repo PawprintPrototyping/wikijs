@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-18T03:39:30.882Z'
+date: '2026-12-18T03:40:28.292Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -12,12 +12,12 @@ dateCreated: '2025-12-15T21:19:22.073Z'
 
 A non-exhaustive index of our tools. Some tools require certification before use, see the page for the tool for more information
 
-# Large tools
+## Large tools
 * [80W Laser cutter](/tools/laser)
 * [Compressor](/tools/compressor)
 * [Forklift](/tools/forklift)
 
-# Battery Powered Hand Tools
+## Battery Powered Hand Tools
 * [RYOBI 3/8" Crown Stapler P317](/tools/ryobi-3-8-crown-stapler-p317)
 * [RYOBI 7-1/4 in. Circular Saw P508](/tools/ryobi-7-1-4-in-circular-saw-p508)
 * [RYOBI Angle Grinder PCL445](/tools/ryobi-angle-grinder-pcl445)
