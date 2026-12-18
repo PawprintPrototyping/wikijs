@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-18T03:37:19.777Z'
+date: '2026-12-18T03:39:30.882Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -62,9 +62,12 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Ellageo Plus Embroidery Machine BLL2](/tools/ellageo-plus-embroidery-machine-bll2)
 
 # Electronics Workbench
+* Opulo V4 Desktop Pick - N - Place
+  * Opulo 8mm Feeders
+  * Opulo 12mm Feeders
 * [Anritsu MS2802A Spectrum Analyzer](/tools/anritsu-ms2802a-spectrum-analyzer)
 * [Rigol DP832A Linear Power Supply](/tools/rigol-dp832a-linear-power-supply)
-* DC electronic load
+* DC Electronic Load
 * [Saleae Logic 8](/tools/saleae-logic-8)
 * [Siglent SDS1104X-E (100 MHz, 1 GSa/s Dual, 500 MSa/s Quad) Oscilloscope](/tools/siglent-sds1104x-e-100-mhz-1-gsa-s-dual-500-msa-s-quad-oscilloscope)
 * [Soldering station, hot air](/tools/x-tronic-hot-air-rework-station-6040-xts)
