@@ -1,8 +1,8 @@
 ---
-title: BAUER 4 in. x 36 in. Belt and 6 in. Disc Sander
+title: Bauer 4 in. x 36 in. Belt and 6 in. Disc Sander
 description: ''
 published: true
-date: '2026-12-21T08:35:45.080Z'
+date: '2026-12-21T08:38:32.234Z'
 tags:
   - tool
   - sanding
@@ -11,7 +11,7 @@ editor: markdown
 dateCreated: '2026-12-21T08:35:45.080Z'
 ---
 
-# BAUER 4 in. x 36 in. Belt and 6 in. Disc Sander
+# Bauer 4 in. x 36 in. Belt and 6 in. Disc Sander
 
 >🤚 Tool Info
 >>![certification](/certification.svg =20x) Certification Required
