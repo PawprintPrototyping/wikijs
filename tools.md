@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-21T08:19:03.799Z'
+date: '2026-12-21T08:37:19.818Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -32,6 +32,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * Table saw and router (Woodworking bench colocated by [Incognito Wang](https://t.me/incognito_wang))
 * [Laguna Tools 13" Band Saw](/tools/laguna-tools-13-band-saw)
 * [WEN DP1050 10-Inch Benchtop Drill Press](/tools/wen-dp1050-10-inch-benchtop-drill-press)
+* [Bauer 4 in. x 36 in. Belt and 6 in. Disc Sander](/tools/bauer-4-in-x-36-in-belt-and-6-in-disc-sander)
 
 ## Metalworking
 
@@ -87,7 +88,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Office PC (Windows, Dell Precision T3500)](/tools/office-pc-windows-dell-precision-t3500)
 * Laser PC
 
-## 3D printers
+## 3D Printers
 * [Bo Sheep (Prusa Mk4s)](/3d-printing/bomk4s)
 * [2x Bambu AMS](/3d-printing/bookera1ams)
 * [Eclipse (Bambu X-1 Carbon)](/3d-printing/eclipsex1c)
