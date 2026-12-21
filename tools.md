@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-21T07:41:27.496Z'
+date: '2026-12-21T07:47:14.623Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -98,6 +98,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 ## Cleaning
 * [Rigid 12 Gallon 5 HP Shop Vac](/tools/rigid-12-gallon-5-hp-shop-vac)
 * [Comfee DCDC22P Dishwasher](/tools/dish-washer)
+* [Dyson DC25 Upright Ball Vacuum](/tools/dyson-dc25)
 
 # Making a New Tool Entry
 1) Clone the [Template](/tools/template)
