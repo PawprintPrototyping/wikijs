@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-21T07:47:14.623Z'
+date: '2026-12-21T08:19:03.799Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -82,6 +82,10 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [HP 8350B Sweep Oscillator](/tools/hp-8350b-sweep-oscillator)
 * [Mantis Elite Stereo Microscope](/tools/mantis-elite-stereo-microscope)
 * [UV EPROM Eraser](/tools/uv-eprom-eraser)
+
+## Computers
+* [Office PC (Windows, Dell Precision T3500)](/tools/office-pc-windows-dell-precision-t3500)
+* Laser PC
 
 ## 3D printers
 * [Bo Sheep (Prusa Mk4s)](/3d-printing/bomk4s)
