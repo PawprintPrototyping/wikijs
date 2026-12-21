@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-18T03:42:03.631Z'
+date: '2026-12-21T07:41:27.496Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -53,6 +53,9 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Thermal Laminator](/tools/laminator.md)
 * [VEVOR Button Maker](/tools/vevor-button-maker)
 * [Silhouette Cameo 4 Pro](/tools/silhouette-cameo-4-pro)
+
+## Painting
+* [Airbrush Spray Booth HS-E420DCL](/tools/airbrush-spray-booth-hs-e420dcl)
 
 ## Textiles 
 * [Bernina 1005 Sewing Machine](/tools/bernina-1005)
