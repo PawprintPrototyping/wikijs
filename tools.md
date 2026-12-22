@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T04:09:30.285Z'
+date: '2026-12-22T04:15:30.382Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -90,6 +90,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [HP 8350B Sweep Oscillator](/tools/hp-8350b-sweep-oscillator)
 * [Mantis Elite Stereo Microscope](/tools/mantis-elite-stereo-microscope)
 * [UV EPROM Eraser](/tools/uv-eprom-eraser)
+* [Keithley 172A Bench Multimeter](/tools/keithley-172a-bench-multimeter)
 
 ## Computers
 * [Office PC (Windows, Dell Precision T3500)](/tools/office-pc-windows-dell-precision-t3500)
