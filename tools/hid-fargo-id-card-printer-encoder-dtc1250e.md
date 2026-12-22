@@ -2,9 +2,10 @@
 title: HID FARGO ID Card Printer & Encoder DTC1250e
 description: ''
 published: true
-date: '2026-12-22T03:06:53.404Z'
+date: '2026-12-22T03:07:15.468Z'
 tags:
   - tool
+  - 2d-printing
 editor: markdown
 dateCreated: '2026-12-22T03:06:53.404Z'
 ---
