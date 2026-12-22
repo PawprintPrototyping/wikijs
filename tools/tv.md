@@ -2,8 +2,10 @@
 title: TV
 description: ''
 published: true
-date: '2026-12-07T04:48:37.103Z'
-tags: []
+date: '2026-12-22T03:11:21.565Z'
+tags:
+  - tool
+  - electronics
 editor: markdown
 dateCreated: '2025-12-15T21:35:18.511Z'
 ---
@@ -20,6 +22,8 @@ dateCreated: '2025-12-15T21:35:18.511Z'
 >{.is-info}
 >
 >{.is-info}
+
+![main-tv.jpg](/img/main-tv.jpg)
 
 _Do you like pixels?!_
 
