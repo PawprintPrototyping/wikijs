@@ -2,7 +2,7 @@
 title: Flammables Cabinet
 description: ''
 published: true
-date: '2026-12-22T02:35:35.571Z'
+date: '2026-12-22T02:52:56.455Z'
 tags:
   - tool
   - cleaning
@@ -28,7 +28,7 @@ dateCreated: '2026-12-22T02:35:35.571Z'
 
 # Description
 
-The cabinet where we store all of our stuff that can explode and catch fire and ruin your day. Volatile cleaners, adhesives, and chemicals are kept in here. Paint is kept elsewhere.
+The cabinet where we store all of our stuff that can explode and catch fire and ruin your day. Volatile cleaners, adhesives, and chemicals are kept in here. [Paint is kept elsewhere](/tools/paint-cabinet).
 
 ## Hazards
 
