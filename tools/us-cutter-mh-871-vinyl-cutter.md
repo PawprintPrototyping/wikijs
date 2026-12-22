@@ -2,7 +2,7 @@
 title: US Cutter MH 871 Vinyl Cutter
 description: ''
 published: true
-date: '2026-12-22T03:28:48.680Z'
+date: '2026-12-22T03:30:28.132Z'
 tags:
   - tool
   - 2d-printing
@@ -25,7 +25,7 @@ dateCreated: '2026-12-22T03:28:20.203Z'
 
 # Description
 
-Computer controlled vinyl cutter. Used for cutting our large vinyl decals to put on buildings, walls, signs, strange white vans, etc. It is controlled by the office PC and unfortunately requires the use of annoying and proprietary software.
+Computer controlled vinyl cutter. Used for cutting our large vinyl decals to put on buildings, walls, signs, strange white vans, etc. It is controlled by the office PC, either Inkcut or Signmaster Pro.
 
 # Manual
 
