@@ -2,7 +2,7 @@
 title: US Cutter MH 871 Vinyl Cutter
 description: ''
 published: true
-date: '2026-12-22T03:30:28.132Z'
+date: '2026-12-22T03:44:29.707Z'
 tags:
   - tool
   - 2d-printing
@@ -29,7 +29,7 @@ Computer controlled vinyl cutter. Used for cutting our large vinyl decals to put
 
 # Manual
 
-[mh-manual-09172019-small.pdf](/pdf/mh-manual-09172019-small.pdf)
+[mh-manual-09172019-small.pdf](/pdf/mh-manul-09172019-small.pdf)
 
 # Tool History
 
