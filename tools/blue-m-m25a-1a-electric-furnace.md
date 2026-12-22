@@ -2,7 +2,7 @@
 title: Blue M M25A-1A Electric Furnace
 description: ''
 published: true
-date: '2026-12-22T02:02:37.869Z'
+date: '2026-12-22T02:40:49.297Z'
 tags:
   - tool
   - metalworking
@@ -13,7 +13,7 @@ dateCreated: '2026-12-22T02:01:08.497Z'
 # Blue M M25A-1A Electric Furnace
 
 >🤚 Tool Info
->>🤚 __Do Not Use__
+>>__Certification Required__
 >{.is-danger}
 >
 >>🤚 __Do Not Hack__
@@ -28,27 +28,30 @@ dateCreated: '2026-12-22T02:01:08.497Z'
 
 # Description
 
-Electric furnace for metal working. 
+Electric furnace for metal working and heat treating.
 
 # Safety and Certification
 
-- :goggles: Don't use it yet!
+- :goggles: Heat resistant gloves and eye protection
 
 ## Hazards
 
->THIS FURNACE LIKELY CONTAINS ASBESTOS. Do not use until we verify that it functions correctly.
+>This furnace gets extremely hot and can cause third degree burns extremely quickly. Certification required.
+{.is-danger}
+
+>This likely contains asbestos. DO NOT attempt to service or repair it on your own.
 {.is-danger}
 
 # Certified Members
 
 |Member Name | Certified By | Date           |
 |------------|--------------|----------------|
-|Nobody! | No one!    | Ever!     |
+|Bocuma | Bocuma    | A while ago     |
 
 
 # Manual
 
-Contacted manufacturer for the manual
+Contacted manufacturer for the manual, waiting to hear back
 
 
 # Tool History
