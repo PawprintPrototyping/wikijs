@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T03:07:45.697Z'
+date: '2026-12-22T03:30:06.857Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -53,7 +53,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Dell 2155cn Color MFP](/2d-printing/dell-2155cn)
 * [Epson ET 3850](/2d-printing/epson-et-3850)
 * [Epson ST 2000](/2d-printing/epson-st-2000)
-* 28" wide vinyl cutter
+* [US Cutter MH 871 Vinyl Cutter](/tools/us-cutter-mh-871-vinyl-cutter)
   * Works with Inkcut, or Signmaster Pro licensed on office PC
 * [Thermal Laminator](/tools/laminator.md)
 * [VEVOR Button Maker](/tools/vevor-button-maker)
@@ -62,6 +62,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 
 ## Painting
 * [Airbrush Spray Booth HS-E420DCL](/tools/airbrush-spray-booth-hs-e420dcl)
+* [Paint Cabinet](/tools/paint-cabinet)
 
 ## Textiles 
 * [Bernina 1005 Sewing Machine](/tools/bernina-1005)
@@ -91,7 +92,6 @@ A non-exhaustive index of our tools. Some tools require certification before use
 
 ## Computers
 * [Office PC (Windows, Dell Precision T3500)](/tools/office-pc-windows-dell-precision-t3500)
-* Laser PC
 
 ## 3D Printers
 * [Bo Sheep (Prusa Mk4s)](/3d-printing/bomk4s)
@@ -112,7 +112,6 @@ A non-exhaustive index of our tools. Some tools require certification before use
 
 ## Miscellaneous Tools, Consumables, Equipment
 * [Flammables Cabinet](/tools/flammables-cabinet) 
-* [Paint Cabinet](/tools/paint-cabinet)
 
 # Making a New Tool Entry
 1) Clone the [Template](/tools/template)
