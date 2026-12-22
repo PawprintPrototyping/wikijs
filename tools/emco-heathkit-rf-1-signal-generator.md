@@ -2,7 +2,7 @@
 title: Emco (Heathkit) RF-1 Signal Generator
 description: ''
 published: true
-date: '2026-12-22T04:20:45.690Z'
+date: '2026-12-22T04:37:47.948Z'
 tags:
   - tool
   - electronics
@@ -10,7 +10,7 @@ editor: markdown
 dateCreated: '2026-12-22T04:20:45.690Z'
 ---
 
-# Emco (Heathkit) RF-1 Signal Generator
+# Emco (Leader) RF-1 Signal Generator
 
 >🤚 Tool Info
 >>🐾 Owner: Pawprint Prototyping
@@ -22,11 +22,16 @@ dateCreated: '2026-12-22T04:20:45.690Z'
 
 # Description
 
-Very basic, very simple signal generator. This was a kit, so it's very hackable and serviceable. See the manual below. Update the tool history if you hack it or repair it.
+Very basic, very simple signal generator. Very hackable and serviceable. See the manual below. Update the tool history if you hack it or repair it.
 
 # Maintenance
 
-[heathkit-rf-1-signal-generator-assembly-manual.pdf](/pdf/heathkit-rf-1-signal-generator-assembly-manual.pdf)
+Full Manual
+[leader-lsg-17-service-user-id9520.pdf](/pdf/leader-lsg-17-service-user-id9520.pdf)
+
+Full Manual, but in German (For fun! Just kidding, no fun in Germany)
+[leader-lsg-17-userschematics-id11850.pdf](/pdf/leader-lsg-17-userschematics-id11850.pdf)
+
 
 # Tool History
 
