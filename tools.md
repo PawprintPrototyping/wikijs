@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T02:52:13.886Z'
+date: '2026-12-22T03:07:45.697Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -58,6 +58,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Thermal Laminator](/tools/laminator.md)
 * [VEVOR Button Maker](/tools/vevor-button-maker)
 * [Silhouette Cameo 4 Pro](/tools/silhouette-cameo-4-pro)
+* [HID FARGO ID Card Printer & Encoder DTC1250e](/tools/hid-fargo-id-card-printer-encoder-dtc1250e)
 
 ## Painting
 * [Airbrush Spray Booth HS-E420DCL](/tools/airbrush-spray-booth-hs-e420dcl)
