@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-21T08:37:19.818Z'
+date: '2026-12-22T01:57:02.682Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -33,6 +33,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Laguna Tools 13" Band Saw](/tools/laguna-tools-13-band-saw)
 * [WEN DP1050 10-Inch Benchtop Drill Press](/tools/wen-dp1050-10-inch-benchtop-drill-press)
 * [Bauer 4 in. x 36 in. Belt and 6 in. Disc Sander](/tools/bauer-4-in-x-36-in-belt-and-6-in-disc-sander)
+* [Central Machinery 1 in. x 30 in. Belt and 5 in. Disc Sander](/tools/central-machinery-1-in-x-30-in-belt-and-5-in-disc-sander)
 
 ## Metalworking
 
