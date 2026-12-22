@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T02:37:42.138Z'
+date: '2026-12-22T02:52:13.886Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -111,6 +111,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 
 ## Miscellaneous Tools, Consumables, Equipment
 * [Flammables Cabinet](/tools/flammables-cabinet) 
+* [Paint Cabinet](/tools/paint-cabinet)
 
 # Making a New Tool Entry
 1) Clone the [Template](/tools/template)
