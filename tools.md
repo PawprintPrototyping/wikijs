@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T04:15:30.382Z'
+date: '2026-12-22T04:22:41.270Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -91,6 +91,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Mantis Elite Stereo Microscope](/tools/mantis-elite-stereo-microscope)
 * [UV EPROM Eraser](/tools/uv-eprom-eraser)
 * [Keithley 172A Bench Multimeter](/tools/keithley-172a-bench-multimeter)
+* [Emco (Heathkit) RF-1 Signal Generator](/tools/emco-heathkit-rf-1-signal-generator)
 
 ## Computers
 * [Office PC (Windows, Dell Precision T3500)](/tools/office-pc-windows-dell-precision-t3500)
