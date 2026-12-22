@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T02:21:31.910Z'
+date: '2026-12-22T02:29:15.088Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -46,6 +46,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Bridgeport Mill](/tools/bridgeport-mill)
 * [Blue M M25A-1A Electric Furnace](/tools/blue-m-m25a-1a-electric-furnace)
 * [Central Pneumatic 3/16" Air Hydraulic Riveter](/tools/central-pneumatic-3-16-air-hydraulic-riveter)
+* [Dewalt Deep Cut Band Saw DWM120](/tools/dewalt-deep-cut-band-saw-dwm120)
 
 ## Graphic Arts
 * [Canon PIXMA PRO-100](/2d-printing/canon-pixma-pro-100)
