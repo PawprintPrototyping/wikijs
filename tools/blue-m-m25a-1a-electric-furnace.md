@@ -2,9 +2,10 @@
 title: Blue M M25A-1A Electric Furnace
 description: ''
 published: true
-date: '2026-12-22T02:01:08.497Z'
+date: '2026-12-22T02:02:37.869Z'
 tags:
   - tool
+  - metalworking
 editor: markdown
 dateCreated: '2026-12-22T02:01:08.497Z'
 ---
