@@ -2,9 +2,12 @@
 title: Central Pneumatic 3/16" Air Hydraulic Riveter
 description: ''
 published: true
-date: '2026-12-22T02:20:43.917Z'
+date: '2026-12-22T02:21:03.932Z'
 tags:
   - tool
+  - metalworking
+  - leatherworking
+  - textiles
 editor: markdown
 dateCreated: '2026-12-22T02:20:43.917Z'
 ---
