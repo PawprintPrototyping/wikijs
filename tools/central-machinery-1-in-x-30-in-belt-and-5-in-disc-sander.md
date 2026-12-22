@@ -2,9 +2,11 @@
 title: Central Machinery 1 in. x 30 in. Belt and 5 in. Disc Sander
 description: ''
 published: true
-date: '2026-12-22T01:55:52.904Z'
+date: '2026-12-22T01:56:23.128Z'
 tags:
   - tool
+  - wood
+  - metalworking
 editor: markdown
 dateCreated: '2026-12-22T01:55:52.904Z'
 ---
