@@ -2,7 +2,7 @@
 title: US Cutter MH 871 Vinyl Cutter
 description: ''
 published: true
-date: '2026-12-22T03:28:20.203Z'
+date: '2026-12-22T03:28:48.680Z'
 tags:
   - tool
   - 2d-printing
@@ -10,13 +10,9 @@ editor: markdown
 dateCreated: '2026-12-22T03:28:20.203Z'
 ---
 
-# Template for new tools
+# US Cutter MH 871 Vinyl Cutter
 
-
-# The woodworking tools of the blue cabinet
-
->🤚 Tool Info
-
+>🤚 Tool Info\
 >>🤚 __Do Not Hack__
 >{.is-warning}
 >
@@ -24,6 +20,7 @@ dateCreated: '2026-12-22T03:28:20.203Z'
 >{.is-info}
 >
 >{.is-info}
+
 ![us-cutter-mh-871-mk2.jpg](/img/us-cutter-mh-871-mk2.jpg)
 
 # Description
