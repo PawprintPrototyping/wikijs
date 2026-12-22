@@ -2,7 +2,7 @@
 title: Keithley 172A Bench Multimeter
 description: ''
 published: true
-date: '2026-12-22T04:14:59.329Z'
+date: '2026-12-22T04:21:44.803Z'
 tags:
   - tool
   - electronics
@@ -13,9 +13,6 @@ dateCreated: '2026-12-22T04:14:59.329Z'
 # Keithley 172A Bench Multimeter
 
 >🤚 Tool Info
->>🤚 __Do Not Hack__
->{.is-warning}
->
 >>🐾 Owner: Pawprint Prototyping
 >{.is-info}
 >
@@ -25,7 +22,7 @@ dateCreated: '2026-12-22T04:14:59.329Z'
 
 # Description
 
-Basic benchtop multimeter. Older than your dad.
+Basic benchtop multimeter. Older than your dad. Very hackable and serviceable, see the manual below. Update the tool history if you change anything.
 
 # Maintenance
 
