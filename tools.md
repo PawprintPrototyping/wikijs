@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T04:34:11.221Z'
+date: '2026-12-22T04:50:34.056Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -35,6 +35,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Bauer 4 in. x 36 in. Belt and 6 in. Disc Sander](/tools/bauer-4-in-x-36-in-belt-and-6-in-disc-sander)
 * [Central Machinery 1 in. x 30 in. Belt and 5 in. Disc Sander](/tools/central-machinery-1-in-x-30-in-belt-and-5-in-disc-sander)
 * [RYOBI 15 Amp 10 in. Compound Miter Saw TSS103](/tools/ryobi-15-amp-10-in-compound-miter-saw)
+* [Makita SP6000 Track Saw w/ Guide Rail](/tools/makita-sp6000-track-saw-w-guide-rail)
 
 ## Metalworking
 
