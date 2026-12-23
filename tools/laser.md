@@ -2,7 +2,7 @@
 title: 80W Laser Cutter
 description: ''
 published: true
-date: '2026-12-07T04:47:13.565Z'
+date: '2026-12-23T07:45:13.272Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-14T02:00:26.559Z'
@@ -179,63 +179,68 @@ You can also manually level by jogging the Z up and down, and using the short en
 
 # Certified Members
 
-|Member Name  | Certified By | Date           |
-|-------------|--------------|----------------|
-|Rechner Fox  | (Buying it)  | 2020-04-01     |
-|Kataze Skunk | Rechner Fox  | 2021-12-15     |
-|Bokeh        | Kataze Skunk | 2022-04-07     |
-|Mojake       | Kataze Skunk | 2022-04-07     |
-|Amp          | Kataze Skunk | 2022-04-07     |
-|ket          | Kataze Skunk | 2022-04-07     |
-|Tigerpaw     | Kataze Skunk | 2022-04-22     |
-|BrokenWing   | Rechner Fox  | 2022-05-27     |
-|Robin        | Rechner Fox  | 2022-05-27     |
-|Dulse        | Rechner Fox  | 2023-05-16     |
-|Geo          | Mojake       | 2023-06-13     |
-|Kay          | Geo          | 2023-07-29     |
-|Kilte        | Geo          | 2023-09-27     |
-|Bocuma       | Kilte        | 2023-11-28     |
-|Z            | Rechner      | 2024-01-23     |
-|Oreo         | Rechner      | 2024-03-17     |
-|Stanley      | Rechner      | 2024-03-26     |
-|Earthshine   | Rechner      | 2024-03-26     |
-|Oddai        | Rechner      | 2024-04-23     |
-|Guru         | Rechner      | 2024-05-28     |
-|Crystal      | Rechner      | 2024-06-25     |
-|Dingo        | Rechner      | 2024-09-03     |
-|Pawbs        | Rechner      | 2024-09-03     |
-|Nano         | Rechner      | 2024-09-03     |
-|Dacio        | Rechner      | 2024-09-03     |
-|Hufman       | Rechner      | 2024-09-03     |
-|Kathiss      | Rechner      | 2025-02-25     |
-|Nohi         | Rechner      | 2025-02-25     |
-|Jason Jackrel| Rechner      | 2025-06-03     |
-|Tanuki       | Geo          | 2025-06-21     |
-|Quopas       | Kataze       | 2025-07-08     |
-|Scout        | Rechner      | 2025-07-29     |
-|Bandit       | Rechner      | 2025-07-29     |
-|Autunite     | Rechner      | 2025-07-29     |
-|Nic Wah      | Mojake       | 2025-08-12     |
-|Jen          | Rechner      | 2025-08-26     |
-|Cinnabar     | Rechner      | 2025-09-02     |
-|Camila       | Rechner      | 2025-10-07     |
-|Trinity      | Rechner      | 2025-10-07     |
-|Nimbus       | Geo          | 2026-02-03     |
-|Cameron      | Geo          | 2026-02-03     |
-|Kiyo         | Rechner      | 2026-02-17     |
-|Awe          | Rechner, Geo | 2026-06-23     |
-|Yuril        | Rechner      | 2026-07-28     |
-|Ziggy        | Rechner      | 2026-07-28     |
-|Never        | Rechner      | 2026-07-28     |
-|Peter H.     | Geo          | 2026-08-18     |
-|Eric Q.      | Geo          | 2026-08-18     |
-|Ruby         | Rechner      | 2026-09-01     |
-|Parsec       | Rechner      | 2026-09-01     |
-|Vlada        | Rechner      | 2026-10-13     |
-|Jordan       | Rechner      | 2026-10-13     |
-|Matthew      | Rechner      | 2026-10-13     |
-|Flip Bunny   | Rechner      | 2026-10-15     |
-|Howz         | Parsec       | 2026-10-26     |
+::block-diagram
+```mermaid
+flowchart LR
+	Purchased -->|2020-04-01| Rechner_Fox
+	Rechner_Fox -->|2021-12-15| Kataze_Skunk
+	Kataze_Skunk -->|2022-04-07| Bokeh
+	Kataze_Skunk -->|2022-04-07| Mojake
+	Kataze_Skunk -->|2022-04-07| Amp
+	Kataze_Skunk -->|2022-04-07| ket
+	Kataze_Skunk -->|2022-04-22| Tigerpaw
+	Rechner_Fox -->|2022-05-27| BrokenWing
+	Rechner_Fox -->|2022-05-27| Robin
+	Rechner_Fox -->|2023-05-16| Dulse
+	Mojake -->|2023-06-13| Geo
+	Geo -->|2023-07-29| Kay
+	Geo -->|2023-09-27| Kilte
+	Kilte -->|2023-11-28| Bocuma
+	Rechner_Fox -->|2024-01-23| Z
+	Rechner_Fox -->|2024-03-17| Oreo
+	Rechner_Fox -->|2024-03-26| Stanley
+	Rechner_Fox -->|2024-03-26| Earthshine
+	Rechner_Fox -->|2024-04-23| Oddai
+	Rechner_Fox -->|2024-05-28| Guru
+	Rechner_Fox -->|2024-06-25| Crystal
+	Rechner_Fox -->|2024-09-03| Dingo
+	Rechner_Fox -->|2024-09-03| Pawbs
+	Rechner_Fox -->|2024-09-03| Nano
+	Rechner_Fox -->|2024-09-03| Dacio
+	Rechner_Fox -->|2024-09-03| Hufman
+	Rechner_Fox -->|2025-02-25| Kathiss
+	Rechner_Fox -->|2025-02-25| Nohi
+	Rechner_Fox -->|2025-06-03| Jason_Jackrel
+	Geo -->|2025-06-21| Tanuki
+	Kataze_Skunk -->|2025-07-08| Quopas
+	Rechner_Fox -->|2025-07-29| Scout
+	Rechner_Fox -->|2025-07-29| Bandit
+	Rechner_Fox -->|2025-07-29| Autunite
+	Mojake -->|2025-08-12| Nic_Wah
+	Rechner_Fox -->|2025-08-26| Jen
+	Rechner_Fox -->|2025-09-02| Cinnabar
+	Rechner_Fox -->|2025-10-07| Camila
+	Rechner_Fox -->|2025-10-07| Trinity
+	Geo -->|2026-02-03| Nimbus
+	Geo -->|2026-02-03| Cameron
+	Rechner_Fox -->|2026-02-17| Kiyo
+	Rechner_Fox -->|2026-06-23| Awe
+	Geo -->|2026-06-23| Awe
+	Rechner_Fox -->|2026-07-28| Yuril
+	Rechner_Fox -->|2026-07-28| Ziggy
+	Rechner_Fox -->|2026-07-28| Never
+	Geo -->|2026-08-18| Peter_H
+	Geo -->|2026-08-18| Eric_Q
+	Rechner_Fox -->|2026-09-01| Ruby
+	Rechner_Fox -->|2026-09-01| Parsec
+	Rechner_Fox -->|2026-10-13| Vlada
+	Rechner_Fox -->|2026-10-13| Jordan
+	Rechner_Fox -->|2026-10-13| Matthew
+	Rechner_Fox -->|2026-10-15| Flip_Bunny
+	Parsec -->|2026-10-26| Howz
+```
+::
+
 
 
 # Maintenance
