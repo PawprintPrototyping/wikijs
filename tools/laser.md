@@ -2,7 +2,7 @@
 title: 80W Laser Cutter
 description: ''
 published: true
-date: '2026-12-23T07:45:13.272Z'
+date: '2026-12-23T07:51:02.642Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-14T02:00:26.559Z'
@@ -132,8 +132,8 @@ Select an appropriate power and speed for the material you are cutting.  Here ar
 | Acrylic                     | 1/16"     | 25 mm/s  | 18%   |                  |
 | Acrylic                     | 1/8"      | 12 mm/s  | 25%   |                  |
 | Acrylic                     | 1/4"      | 6 mm/s   | 35%   |                  |
-| Arcylic                     | 1/2"      | 4 mm/s   | 45%   |                  |
-| Arylic                      | 3/4"      | 3 mm/s   | 55%   |                  |
+| Acrylic                     | 1/2"      | 4 mm/s   | 45%   |                  |
+| Acrylic                     | 3/4"      | 3 mm/s   | 55%   |                  |
 | Arcylic                     | 1"        | 1 mm/s   | 60%   |                  |
 | Birch wood                  | 1/16"     | 25 mm/s  | 20%   |                  |
 | Birch wood                  | 1/8"      | 12 mm/s  | 25%   |                  |
