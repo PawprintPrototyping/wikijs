@@ -2,7 +2,7 @@
 title: ADS-B Flight Feeder
 description: ''
 published: true
-date: '2026-12-16T20:37:56.753Z'
+date: '2026-12-23T04:42:30.372Z'
 tags: []
 editor: markdown
 dateCreated: '2026-02-11T03:43:49.183Z'
@@ -57,3 +57,4 @@ https://flightfeeder.pawprint.space/
 |AvioADSB|https://avioadsb.org/live/|
 |planedata.io|https://planedata.io/|
 |UlsterRadar|https://ulsterradar.com/map|
+|Squawk|https://getsquawk.app/cameras/ksjc|
