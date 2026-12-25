@@ -2,7 +2,7 @@
 title: Epson ST 2000
 description: ''
 published: true
-date: '2026-12-13T04:12:21.504Z'
+date: '2026-12-25T11:08:52.191Z'
 tags:
   - 2d-printing
   - tool
