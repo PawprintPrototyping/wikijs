@@ -2,10 +2,10 @@
 title: Lockup Checklist
 description: Tasks to complete before leaving the space unoccupied.
 published: true
-date: 2026-02-12T11:26:35.245Z
-tags: 
+date: '2026-12-25T11:01:20.198Z'
+tags: []
 editor: markdown
-dateCreated: 2026-02-12T11:24:04.989Z
+dateCreated: '2026-02-12T11:24:04.989Z'
 ---
 
 # Lockup Checklist
