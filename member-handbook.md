@@ -1,11 +1,13 @@
 ---
 title: Member Handbook
-description: A guide to how PawPrint Prototyping works — governance, culture, and expectations.
+description: >-
+  A guide to how PawPrint Prototyping works — governance, culture, and
+  expectations.
 published: true
-date: 2026-05-23T21:55:56.854Z
-tags: governance
+date: '2026-12-25T11:07:16.300Z'
+tags: []
 editor: markdown
-dateCreated: 2026-05-21T19:03:45.763Z
+dateCreated: '2026-05-21T19:03:45.763Z'
 ---
 
 # Member Handbook
