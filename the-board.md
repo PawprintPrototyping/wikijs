@@ -2,10 +2,10 @@
 title: The Board
 description: The Board of Directors
 published: true
-date: 2026-07-16T18:37:14.276Z
-tags: 
+date: '2026-12-25T11:03:47.547Z'
+tags: []
 editor: markdown
-dateCreated: 2026-04-28T03:47:24.869Z
+dateCreated: '2026-04-28T03:47:24.869Z'
 ---
 
 # The Board
