@@ -1,11 +1,13 @@
 ---
 title: Tool Certifications
-description: Want to operate a tool that requires certification? Here's how to become certified.
+description: >-
+  Want to operate a tool that requires certification? Here's how to become
+  certified.
 published: true
-date: 2026-02-13T01:11:46.684Z
-tags: 
+date: '2026-12-25T11:01:33.432Z'
+tags: []
 editor: markdown
-dateCreated: 2026-02-12T11:52:30.414Z
+dateCreated: '2026-02-12T11:52:30.414Z'
 ---
 
 # Tool Certifications
