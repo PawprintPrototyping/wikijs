@@ -1,11 +1,11 @@
 ---
 title: 2D Printers
-description: 
+description: ''
 published: true
-date: 2026-06-30T01:55:22.426Z
-tags: 
+date: '2026-12-25T11:07:56.144Z'
+tags: []
 editor: markdown
-dateCreated: 2026-06-29T20:54:02.933Z
+dateCreated: '2026-06-29T20:54:02.933Z'
 ---
 
 # 2D Printers
@@ -30,4 +30,3 @@ Pawprint has a variety 2D Printers that can be used for printing needs.
 - [EPSON WorkForce ST-2000 Color Printer and Scanner](/2d-printing/epson-st-2000) Dyesub Printer
 
 - [Canon PIXMA PRO-100](/2d-printing/canon-pixma-pro-100) Large Format Printer
-
