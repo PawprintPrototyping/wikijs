@@ -2,10 +2,10 @@
 title: Welcome
 description: Information about the space, mostly for (new) members.
 published: true
-date: 2026-01-29T06:42:43.629Z
-tags: 
+date: '2026-12-25T10:59:35.471Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-15T01:23:46.312Z
+dateCreated: '2025-12-15T01:23:46.312Z'
 ---
 
 # Welcome!
