@@ -2,7 +2,7 @@
 title: Canon PIXMA PRO-100
 description: ''
 published: true
-date: '2026-12-13T04:15:30.429Z'
+date: '2026-12-25T11:08:22.263Z'
 tags:
   - 2d-printing
   - tool
