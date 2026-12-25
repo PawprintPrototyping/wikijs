@@ -2,7 +2,7 @@
 title: Laguna Tools 13" Band Saw (Rebadged Meber P320)
 description: ''
 published: true
-date: '2026-12-18T03:57:31.642Z'
+date: '2026-12-25T12:34:46.461Z'
 tags:
   - tool
   - woodworking
@@ -28,7 +28,7 @@ dateCreated: '2026-12-09T06:12:33.471Z'
 
 # Description
 
-Basic 13" band saw. Looks like it was made in italy in 1985 (unc bandsaw). Most information on it has been lost to time. We think it's a rebadged Meber P320 (Professional 320). Feel free to speak to certified members about it instead.
+Basic 13" band saw. Looks like it was made in italy in 1996 (unc bandsaw). Most information on it has been lost to time. We think it's a rebadged Meber P320 (Professional 320). Feel free to speak to certified members about it.
 
 # Safety and Certification
 
