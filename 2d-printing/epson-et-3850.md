@@ -2,7 +2,7 @@
 title: Epson ET 3850
 description: You like making labels, don't you
 published: true
-date: '2026-12-13T04:10:58.269Z'
+date: '2026-12-25T11:09:07.805Z'
 tags:
   - 2d-printing
   - tool
