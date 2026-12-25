@@ -2,10 +2,10 @@
 title: Participation
 description: How to get involved at PawPrint Prototyping beyond just showing up.
 published: true
-date: 2026-05-23T21:57:28.318Z
-tags: governance
+date: '2026-12-25T11:07:37.616Z'
+tags: []
 editor: markdown
-dateCreated: 2026-05-21T19:03:48.507Z
+dateCreated: '2026-05-21T19:03:48.507Z'
 ---
 
 # Participation
