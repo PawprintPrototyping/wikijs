@@ -2,7 +2,7 @@
 title: Home
 description: ''
 published: true
-date: '2026-12-12T05:42:02.898Z'
+date: '2026-12-25T05:59:18.794Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-13T23:10:08.382Z'
@@ -34,6 +34,7 @@ Welcome to the Pawprint Wiki. Here you'll find documentation about our tools, ho
 - [3D Printers](/3d-printing) — FDM and resin printers, materials compatibility, and operating procedures. Certification required.
 - [Electronics Workbench](/electronics/index) — Oscilloscopes, power supplies, soldering stations, RF equipment, and more.
 - [Tool Certifications](/tool-certifications) — Some tools require a sign-off before use. Here's which ones and how to get certified.
+- [EV Charging](/ev-charging) — You may charge your EV at the space! First come first serve. Bring an adapter if you have a Tesla.
 
 ## Operations
 
