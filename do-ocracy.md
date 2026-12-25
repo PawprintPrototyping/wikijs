@@ -2,10 +2,10 @@
 title: Do-ocracy
 description: How things get done at Pawprint Prototyping.
 published: true
-date: 2026-05-23T22:25:17.101Z
-tags: governance
+date: '2026-12-25T11:05:18.690Z'
+tags: []
 editor: markdown
-dateCreated: 2026-05-21T19:03:36.969Z
+dateCreated: '2026-05-21T19:03:36.969Z'
 ---
 
 # Do-ocracy
