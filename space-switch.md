@@ -2,10 +2,10 @@
 title: Space Switch
 description: Information about the space when it's open, for both guests and members.
 published: true
-date: 2026-07-08T20:43:36.368Z
-tags: 
+date: '2026-12-25T10:59:18.624Z'
+tags: []
 editor: markdown
-dateCreated: 2025-12-15T01:20:43.245Z
+dateCreated: '2025-12-15T01:20:43.245Z'
 ---
 
 # Space Switch
