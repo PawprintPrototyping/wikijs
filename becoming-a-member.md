@@ -2,10 +2,10 @@
 title: Becoming a Member
 description: How to become a mamber at PawPrint Prototyping
 published: true
-date: 2026-05-21T19:14:25.790Z
-tags: 
+date: '2026-12-25T11:05:01.441Z'
+tags: []
 editor: markdown
-dateCreated: 2026-05-06T03:56:46.816Z
+dateCreated: '2026-05-06T03:56:46.816Z'
 ---
 
 # Becoming a Member
