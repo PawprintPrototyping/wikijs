@@ -1,11 +1,11 @@
 ---
 title: Eclipse (Bambu X-1 Carbon)
-description: 
+description: ''
 published: true
-date: 2026-08-02T02:20:40.160Z
-tags: 
+date: '2026-12-25T11:11:46.615Z'
+tags: []
 editor: markdown
-dateCreated: 2026-08-02T02:20:40.160Z
+dateCreated: '2026-08-02T02:20:40.160Z'
 ---
 
 >🤚 Tool Info
