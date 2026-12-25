@@ -1,11 +1,11 @@
 ---
 title: No Sleeping at Pawprint
-description: 
+description: ''
 published: false
-date: 2026-09-25T19:26:55.304Z
-tags: standards
+date: '2026-12-25T11:13:45.891Z'
+tags: []
 editor: markdown
-dateCreated: 2026-09-25T19:26:55.304Z
+dateCreated: '2026-09-25T19:26:55.304Z'
 ---
 
 # No Sleeping at Pawprint
