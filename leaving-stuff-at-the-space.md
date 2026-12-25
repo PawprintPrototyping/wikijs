@@ -2,10 +2,10 @@
 title: Leaving Stuff at the Space
 description: Colocation, donation, and the parking pass system
 published: true
-date: 2026-10-31T22:00:48.830Z
-tags: 
+date: '2026-12-25T11:04:40.337Z'
+tags: []
 editor: markdown
-dateCreated: 2026-04-28T03:51:24.665Z
+dateCreated: '2026-04-28T03:51:24.665Z'
 ---
 
 # Leaving Stuff at the Space
