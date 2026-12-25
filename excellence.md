@@ -2,7 +2,7 @@
 title: Excellence
 description: Be excellent to each other.
 published: true
-date: '2026-12-09T08:47:50.173Z'
+date: '2026-12-25T11:06:29.609Z'
 tags: []
 editor: markdown
 dateCreated: '2026-05-21T19:03:41.018Z'
