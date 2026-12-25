@@ -2,7 +2,7 @@
 title: Safety Equipment
 description: ''
 published: false
-date: '2026-12-25T09:17:24.068Z'
+date: '2026-12-25T10:04:36.641Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-25T09:17:24.068Z'
@@ -67,6 +67,9 @@ https://www.stopthebleed.org/
 __If you ever feel the need to use the AED, immediately call 911.__
 
 Pawprint Prototyping is equipped with an AED that can save someones life if they are suffering from [Atrial Fibrillation](https://www.mayoclinic.org/diseases-conditions/atrial-fibrillation/symptoms-causes/syc-20350624). __The AED is smart enough to not administer shocks if the subject is not suffering atrial fibrillation.__ Do not be afraid to use it. 
+
+You can see the operation of our AED here
+https://www.youtube.com/watch?v=o_lCQqt1HvQ
 
 ![aed-open.jpg](/img/aed-open.jpg)
 
