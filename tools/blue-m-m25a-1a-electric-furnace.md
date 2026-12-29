@@ -2,7 +2,7 @@
 title: Blue M M25A-1A Electric Furnace
 description: ''
 published: true
-date: '2026-12-22T02:40:49.297Z'
+date: '2026-12-29T23:58:22.878Z'
 tags:
   - tool
   - metalworking
@@ -51,8 +51,7 @@ Electric furnace for metal working and heat treating.
 
 # Manual
 
-Contacted manufacturer for the manual, waiting to hear back
-
+[m10a-1a-m15a-1a-m25a-1a-m30a-1c-operation-maintenance-dated-december-1973.pdf](/pdf/m10a-1a-m15a-1a-m25a-1a-m30a-1c-operation-maintenance-dated-december-1973.pdf)
 
 # Tool History
 
