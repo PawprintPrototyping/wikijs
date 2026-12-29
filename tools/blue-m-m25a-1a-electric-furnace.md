@@ -2,7 +2,7 @@
 title: Blue M M25A-1A Electric Furnace
 description: ''
 published: true
-date: '2026-12-29T23:58:22.878Z'
+date: '2026-12-29T23:59:32.044Z'
 tags:
   - tool
   - metalworking
@@ -39,7 +39,7 @@ Electric furnace for metal working and heat treating.
 >This furnace gets extremely hot and can cause third degree burns extremely quickly. Certification required.
 {.is-danger}
 
->This likely contains asbestos. DO NOT attempt to service or repair it on your own.
+>This *likely* contains asbestos. DO NOT attempt to service or repair it on your own. Normal use is safe, exposed insulation is regular fire bricks.
 {.is-danger}
 
 # Certified Members
