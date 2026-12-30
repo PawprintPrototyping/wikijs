@@ -2,7 +2,7 @@
 title: Tools
 description: ''
 published: true
-date: '2026-12-22T04:50:34.056Z'
+date: '2026-12-30T04:02:47.890Z'
 tags: []
 editor: markdown
 dateCreated: '2025-12-15T21:19:22.073Z'
@@ -92,7 +92,7 @@ A non-exhaustive index of our tools. Some tools require certification before use
 * [Mantis Elite Stereo Microscope](/tools/mantis-elite-stereo-microscope)
 * [UV EPROM Eraser](/tools/uv-eprom-eraser)
 * [Keithley 172A Bench Multimeter](/tools/keithley-172a-bench-multimeter)
-* [Emco (Heathkit) RF-1 Signal Generator](/tools/emco-heathkit-rf-1-signal-generator)
+* [Emco (Leader) RF-1 Signal Generator](/tools/emco-heathkit-rf-1-signal-generator)
 * [MHS-5200A Dual Channel DDS Signal Generator](/tools/mhs-5200a-dual-channel-dds-signal-generator)
 
 ## Computers
