@@ -1,8 +1,8 @@
 ---
-title: Emco (Heathkit) RF-1 Signal Generator
+title: Emco (Leader) RF-1 Signal Generator
 description: ''
 published: true
-date: '2026-12-22T04:37:47.948Z'
+date: '2026-12-30T03:51:08.775Z'
 tags:
   - tool
   - electronics
