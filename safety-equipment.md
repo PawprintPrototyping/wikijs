@@ -2,7 +2,7 @@
 title: Safety Equipment
 description: ''
 published: false
-date: '2026-12-25T11:13:10.045Z'
+date: '2026-12-30T08:27:26.008Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-25T09:17:24.068Z'
@@ -14,7 +14,11 @@ dateCreated: '2026-12-25T09:17:24.068Z'
 
 // TODO: Photos, more research
 
-There are several fire extinguishers at Pawprint Prototyping. There is an ABC fire extinguisher in the office, there should be another by the old laser, and there's a CO2 one in unit 25. Document all locations and types, with photos.
+There are several fire extinguishers at Pawprint Prototyping. There is an ABC fire extinguisher in the Unit 24 Entryway, Office, and 3D Printer area. There is a Halon fire extinguisher next to the blue laser cutter along with a fire blanket.
+
+In Unit 25 there is a ABC fire extinguisher in the front of the bay next to the rollup and another at the back of the bay next to the forklift hole. 
+
+Document all locations and types, with photos.
 
 If any fire extinguisher is expired, under pressure, or over pressure, immediately notify the board. Pawprint Prototyping is required by law to have adequate fire suppression equipment at the space.
 
