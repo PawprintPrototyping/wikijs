@@ -2,7 +2,7 @@
 title: Canon PIXMA PRO-100
 description: ''
 published: true
-date: '2026-12-25T11:08:22.263Z'
+date: '2026-12-31T10:26:50.684Z'
 tags:
   - 2d-printing
   - tool
@@ -10,7 +10,7 @@ editor: markdown
 dateCreated: '2026-06-30T01:54:34.879Z'
 ---
 
-# Canon PIXMA PRO-100
+# Squirtle (Canon PIXMA PRO-100)
 
 >🤚 Tool Info
 >>🤚 __Do Not Hack__
