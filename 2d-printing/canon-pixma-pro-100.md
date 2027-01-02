@@ -2,7 +2,7 @@
 title: Canon PIXMA PRO-100
 description: ''
 published: true
-date: '2026-12-31T10:26:50.684Z'
+date: '2027-01-02T00:53:15.240Z'
 tags:
   - 2d-printing
   - tool
@@ -36,6 +36,10 @@ You can check that the printer is handling connections correctly through HTTP se
 
 ### Drivers
 This printer really likes for you to use the Canon drivers, they can be downloaded from the [Canon support site](https://www.usa.canon.com/support/p/pixma-pro-100)
+
+
+[Windows](https://pdisp01.c-wss.com/gdl/WWUFORedirectTarget.do?id=MDEwMDAwNDUyOTA4&cmp=ABR&lang=EN)
+[macOS](https://pdisp01.c-wss.com/gdl/WWUFORedirectTarget.do?id=MDEwMDAxMTUyNTA2&cmp=ABR&lang=EN)
 
 
 # Safety and Certification
